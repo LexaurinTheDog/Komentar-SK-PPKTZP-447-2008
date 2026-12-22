@@ -1,5 +1,7 @@
 # Komentár k zákonu č. 447/2008 Z. z. o peňažných príspevkoch na kompenzáciu ťažkého zdravotného postihnutia a o zmene a doplnení niektorých zákonov
 
+[Výber z judikatúry NS SR](judikatura/README.md)
+
 Odborný komentár k slovenskému zákonu o peňažných príspevkoch na kompenzáciu ťažkého zdravotného postihnutia – základnému predpisu, ktorý upravuje peňažnú pomoc osobám s ťažkým zdravotným postihnutím pri prekonávaní sociálnych dôsledkov ich postihnutia. Zákon vymedzuje oblasti kompenzácie (mobilita a orientácia, komunikácia, zvýšené výdavky, sebaobsluha), lekársku posudkovú činnosť v nadväznosti na integrovanú posudkovú činnosť, zisťovanie príjmu a majetku, štrnásť druhov peňažných príspevkov (osobná asistencia, pomôcky, zdvíhacie zariadenia, osobné motorové vozidlo, preprava, úpravy bytu, domu a garáže, zvýšené výdavky, opatrovanie), preukaz fyzickej osoby s ťažkým zdravotným postihnutím, parkovací preukaz, pôsobnosť príslušných orgánov, konanie a povinnosti účastníkov. Článkom II dopĺňal zákon o poskytovateľoch zdravotnej starostlivosti.
 
 Komentár obsahuje **98 jednotiek** (§ 1 – § 68 Čl. I vrátane vložených paragrafov, Čl. II, Čl. IV a prílohy) v **5 kapitolách**. Pri každej jednotke je uvedené doslovné znenie a súvislý výklad.
@@ -23,7 +25,7 @@ Prehľad kapitol je v [INDEX.md](INDEX.md). Systematika zákona, členenie komen
 
 ## Metóda
 
-Doslovné znenie predpisu bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (konsolidované znenie, verzia 20260701) a jeho zhoda so zdrojom je overovaná automaticky; poznámky pod čiarou sa uvádzajú tak, ako ich obsahuje zdroj. Výklad vychádza zo samotného textu zákona, jeho systematiky a poznámok pod čiarou, bez využitia komerčných právnych databáz. **Judikatúra nie je súčasťou tejto verzie komentára.** Iné predpisy sa spomínajú len v rozsahu, v akom na ne odkazuje samotný zdroj. Príklady v komentári sú fiktívne.
+Doslovné znenie predpisu bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (konsolidované znenie, verzia 20260701) a jeho zhoda so zdrojom je overovaná automaticky; poznámky pod čiarou sa uvádzajú tak, ako ich obsahuje zdroj. Výklad vychádza zo samotného textu zákona, jeho systematiky a poznámok pod čiarou, bez využitia komerčných právnych databáz. Iné predpisy sa spomínajú len v rozsahu, v akom na ne odkazuje samotný zdroj. Príklady v komentári sú fiktívne.
 
 ## Licencia a výhrada
 

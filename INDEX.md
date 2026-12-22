@@ -1,5 +1,7 @@
 # INDEX — Komentár k zákonu č. 447/2008 Z. z. o peňažných príspevkoch na kompenzáciu ťažkého zdravotného postihnutia a o zmene a doplnení niektorých zákonov
 
+[Výber z judikatúry NS SR](judikatura/README.md)
+
 - [00-uvod.md](00-uvod.md) — Úvod, metóda, základné údaje
 - [01-zakladne-ustanovenia-posudzovanie-osobna-asistencia.md](01-zakladne-ustanovenia-posudzovanie-osobna-asistencia.md) — Kapitola komentára 01: Prvá a druhá časť, tretia časť – prvá a druhá hlava — Základné ustanovenia, oblasti kompenzácie, posudková činnosť a osobná asistencia (§ 1 – § 23)
 - [02-jednotlive-penazne-prispevky.md](02-jednotlive-penazne-prispevky.md) — Kapitola komentára 02: Tretia časť – tretia až jedenásta hlava — Peňažné príspevky na pomôcky, vozidlo, prepravu, úpravy, zvýšené výdavky a opatrovanie (§ 24 – § 40)

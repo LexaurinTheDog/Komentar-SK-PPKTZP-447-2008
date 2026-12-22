@@ -52,6 +52,11 @@
 >
 > (22) Tlmočník, ktorý k 31. decembru 2010 vykonával tlmočenie v rámci činnosti osobnej asistencie a toto tlmočenie vykonáva aj po 31. decembri 2010, je povinný preukázať sa potvrdením o znalosti komunikovať s fyzickou osobou so sluchovým postihnutím najneskôr do 31. decembra 2011.
 
+**Judikatúra (z miestnych zdrojov) — § 65**
+
+- <a name="jud-sk-148518"></a>*NS SR* [9Sžso/203/2015](https://www.nsud.sk/data/att/bf2/650245.927b54.pdf#page=5) — 2017-04-26, PDF, s. 5 · [karta rozhodnutia](judikatura/NS-SR-9Sžso-203-2015.md)
+  > „Ustanovenie § 65 ods. 5 zákona č. 447/2008 Z.z. je prechodným ustanovením, jeho účelom je napriek legislatívnym zmenám, teda zrušeniu zákona č. 195/1998 Z.z. a nadobudnutiu účinnosti zákona č. 447/2008 Z.z., udržať kontinuitu práva.“
+
 Ustanovenie § 65 otvára siedmu časť a obsahuje pôvodné prechodné ustanovenia, ktoré upravovali prechod z právnej úpravy účinnej do 31. decembra 2008 na tento zákon účinný od 1. januára 2009. Ide o pravidlá s prevažne historickým významom, niektoré však môžu mať dosah aj dnes pri posudzovaní nárokov priznaných pred rokom 2009.
 
 Odsek 1 ustanovuje zásadu, že nedokončené konania o príspevkoch, o príspevku za opatrovanie a o posúdení na účely preukazu sa dokončia podľa nového zákona. Odseky 2 a 3 zachovávajú kontinuitu statusu – občan s ťažkým zdravotným postihnutím podľa predchádzajúcej úpravy sa považuje za fyzickú osobu s ťažkým zdravotným postihnutím a osobitný príjemca zostáva osobitným príjemcom. Odseky 4 až 7 zakotvujú ochranu nadobudnutých posúdení: miera funkčnej poruchy a jednotlivé druhy odkázanosti posúdené pred rokom 2009 sa neprehodnocujú len pre zmenu zákona, ale iba pri zmene zdravotného stavu či ďalších relevantných pomerov; odkázanosť na celodenné, osobné a riadne opatrovanie sa považuje za odkázanosť na opatrovanie. Ak starý posudok nemôže byť podkladom, vypracuje sa nový.

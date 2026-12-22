@@ -1,5 +1,7 @@
 # Úvod — Komentár k zákonu č. 447/2008 Z. z. o peňažných príspevkoch na kompenzáciu ťažkého zdravotného postihnutia a o zmene a doplnení niektorých zákonov
 
+[Výber z judikatúry NS SR](judikatura/README.md)
+
 > **Téma:** Zákon upravuje, ako štát prostredníctvom úradov práce, sociálnych vecí a rodiny pomáha osobám s ťažkým zdravotným postihnutím prekonávať znevýhodnenie, ktoré im vzniká v porovnaní s osobami bez postihnutia rovnakého veku a pohlavia. Pomoc má podobu účelových peňažných príspevkov, preukazu fyzickej osoby s ťažkým zdravotným postihnutím a parkovacieho preukazu; jej cieľom je sociálne začlenenie za aktívnej účasti dotknutej osoby a pri zachovaní jej ľudskej dôstojnosti (§ 1 ods. 2).
 
 ## O tomto komentári
@@ -48,7 +50,7 @@ Komentár je rozdelený do piatich kapitol, ktoré sledujú systematiku zákona,
 
 ## Metóda
 
-Doslovné znenie predpisu bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (verzia 20260701) a jeho zhoda so zdrojom sa overuje automaticky; poznámky pod čiarou sa uvádzajú tak, ako ich obsahuje zdroj. Prílohy, ktoré zdroj obsahuje len ako grafický vzor alebo odkaz na prevzatie súboru, sú v texte zachytené v rozsahu, v akom ich obsahuje textové znenie. Výklad vychádza zo samotného textu zákona, jeho systematiky a poznámok pod čiarou, bez využitia komerčných právnych databáz. **Judikatúra nie je súčasťou tejto verzie komentára.** Iné predpisy sa spomínajú len v rozsahu, v akom na ne odkazuje samotný zdroj. Príklady v komentári sú fiktívne.
+Doslovné znenie predpisu bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (verzia 20260701) a jeho zhoda so zdrojom sa overuje automaticky; poznámky pod čiarou sa uvádzajú tak, ako ich obsahuje zdroj. Prílohy, ktoré zdroj obsahuje len ako grafický vzor alebo odkaz na prevzatie súboru, sú v texte zachytené v rozsahu, v akom ich obsahuje textové znenie. Výklad vychádza zo samotného textu zákona, jeho systematiky a poznámok pod čiarou, bez využitia komerčných právnych databáz. Iné predpisy sa spomínajú len v rozsahu, v akom na ne odkazuje samotný zdroj. Príklady v komentári sú fiktívne.
 
 ## Licencia a výhrada
 
